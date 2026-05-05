@@ -1,20 +1,62 @@
-#SENATI-STORE-API
-Descripción
-Este proyecto consiste en una API backend que permite realizar operaciones CRUD sobre productos y categorías, así como el registro y autenticación de usuarios. Está conectada a una base de datos MongoDB y diseñada para ser consumida por aplicaciones frontend o herramientas como Postman.
+# SENATI STORE API
 
-Tecnologías utilizadas
-Node.js
-Express.js
-MongoDB
-Mongoose
-JSON Web Token (JWT)
-bcryptjs
-dotenv
-cors
-nodemon
+## Descripción del Proyecto
 
-Usuarios
-POST /api/users/register  = Registrar usuario
-POST /api/users/login = Iniciar sesión y obtener token
-GET /api/users/product = Productos
+API REST backend para un sistema de tienda en línea que permite gestionar productos, categorías y usuarios. La aplicación incluye autenticación con JWT, validación de datos y conexión a MongoDB para persistencia de datos.
+
+## Tecnologías Utilizadas
+| Tecnología
+| Node.js
+| Express.js
+| MongoDB
+| Mongoose
+| JWT (jsonwebtoken)
+| bcryptjs
+| dotenv
+| CORS
+| Nodemon
+
+## Demostraciones Requeridas
+
+### #1: Código fuente en GitHub
+- Repositorio con carpeta `src/` completa
+- `.gitignore` excluye `node_modules/` y `.env`
+- `npm install` funciona
+
+
+### #2: API funcionando localmente
+- `npm run dev` inicia sin errores
+- Servidor corriendo en `http://localhost:3000`
+- Endpoint GET `/` responde
+
+### #3: README.md documentado
+- Título y descripción
+- Tecnologías
+- Instalación paso a paso
+- Variables de entorno
+- Lista de endpoints
+
+### #4: API conectada a MongoDB + Endpoints funcionando
+- Conectado a MongoDB exitosamente
+- POST `/api/users/register` funciona
+- POST `/api/users/login` devuelve token JWT
+- GET `/api/products` lista productos
+
+---
+
+## Para Producción
+
+```bash
+npm start
+```
+
+---
+
+## Licencia
+
+ISC
+
+---
+
+**Desarrollado para SENATI - 2026**
 
